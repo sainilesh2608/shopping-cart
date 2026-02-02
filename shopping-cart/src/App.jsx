@@ -97,6 +97,7 @@ function App() {
           setUser={setUser}
           theme={theme}
           setTheme={setTheme}
+          
         />
       )}
 
