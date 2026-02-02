@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "a722",
+      "email": "test@gmail.com",
+      "password": "admin1234"
+    },
+    {
+      "id": "1f19",
+      "email": "test123@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "id": "793b",
+      "email": "sample@gmail.com",
+      "password": "sample"
+    },
+    {
+      "id": "6679",
+      "name": "Nilesh",
+      "email": "nilesh@gmail.com",
+      "password": "nilesh123"
+    },
+    {
+      "id": "80af",
+      "name": "poorna",
+      "email": "poorna@gmail.com",
+      "password": "poorna123"
+    }
+  ]
+}

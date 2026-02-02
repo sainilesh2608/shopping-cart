@@ -1,0 +1,112 @@
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+/* header{
+
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+} */
+.heroCard {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 50px 60px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  animation: fadeUp 1s ease-in-out;
+}
+
+/* Title */
+.heroTitle {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  background: linear-gradient(to right, #ff512f, #f09819);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.heroSubtitle {
+  font-size: 1.05rem;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+}
+
+/* Features */
+.features h4 {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  color: #ffd369;
+}
+
+.features ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 0;
+}
+
+.features li {
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 10px 15px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.features li:hover {
+  transform: translateX(6px);
+  background: rgba(255, 255, 255, 0.18);
+}
+
+/* Button */
+.shopBtn {
+  padding: 14px 34px;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  box-shadow: 0 0 15px rgba(255, 81, 47, 0.6);
+  transition: all 0.3s ease;
+}
+
+.shopBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px rgba(255, 81, 47, 0.9);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .heroCard {
+    padding: 35px 25px;
+  }
+
+  .heroTitle {
+    font-size: 2.1rem;
+  }
+}
